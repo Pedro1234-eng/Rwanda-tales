@@ -1,0 +1,5 @@
+{
+  "name": "Illustrated Story Buildup",
+  "description": "An interactive, choose-your-own-adventure story generator. Provide a character and a setting, and watch an AI-powered storyteller craft a unique tale with illustrations for each part of your journey.",
+  "requestFramePermissions": []
+}
